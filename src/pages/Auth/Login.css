@@ -1,0 +1,68 @@
+.page {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(
+        rgba(0, 0, 0, 0.31),
+        white
+    ),
+    url("BackgroundImage.jpeg") center/cover no-repeat;
+}
+
+.login-card{
+    width:90%;
+    max-width:430px;
+    padding:40px;
+    border: 1px solid rgba(0, 0, 0, 0.139),;
+    background: linear-gradient(
+        rgba(0, 0, 0, 0.801),
+    ),
+    url("BackgroundImage.jpeg") center/cover no-repeat;
+    border-radius:10px;
+    color:rgb(22, 22, 22);
+    box-shadow:0 15px 40px rgba(0,0,0,.35);
+}
+
+.brand{
+    text-align:center;
+    margin:20px 0 120px 0;
+}
+
+.brand h1{
+    font-size:2.4rem;
+    letter-spacing:2px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.role-card{
+    width:100%;
+    padding:15px;
+    margin-bottom:16px;
+    border:none;
+    border-radius:44px;
+    cursor:pointer;
+    transition:.25s ease;
+    color:white;
+}
+
+.admin{
+    background:#06B6D4;
+}
+
+.employee{
+    background:#0F766E;
+}
+
+.role-card:hover{
+    transform:translateY(-3px);
+}
+.btn{
+    display: flex;
+    gap: 10px;
+}
+.role-title{
+    font-size:18px;
+    font-weight:600;
+    text-align: center;
+}

@@ -1,10 +1,10 @@
-import './App.css'
+import  LoginPage  from "./pages/Auth/login.jsx"
 
 function App() {
 
   return (
     <>
-      <h1>Task Workflow System</h1>
+      <LoginPage />
     </>
   )
 }

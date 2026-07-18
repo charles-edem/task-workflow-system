@@ -1,0 +1,35 @@
+.admin-dashboard{
+    background-color: whitesmoke;
+    padding: 50px 80px 0 80px;
+    min-height: 100vh;
+}
+.admin-dashboard h1{
+    margin-bottom: 30px;
+}
+.admin-nav{
+    background-color: #006060;
+    height: 40px;
+    padding: 20px;
+    color: white;
+}
+.dashboard-content{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+.tasks-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.tasks-header h2 {
+  margin: 0;
+  font-size: 18px;
+}
+.left-panel{
+    flex: 2;
+}
+.right-panel{
+    flex: 3;
+}
